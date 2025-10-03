@@ -1,0 +1,36 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 40vw;
+  background-color: white;
+  box-shadow: -2px 0 3px gray;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sb-form {
+  padding: 10px;
+}
+
+.sb-form-field {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.sb-footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(205, 202, 202);
+  padding: 3px 5px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.sb-footer button {
+  margin: 2px 5px;
+}

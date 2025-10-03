@@ -1,0 +1,34 @@
+.filter-panel {
+  background-color: white;
+}
+
+.filter-panel input {
+  padding: 5px;
+  width: 95%;
+  margin: 5px 5px;
+  border-radius: 5px;
+}
+
+.filter-item {
+  background-color: #e6e6e6;
+  border-radius: 5px;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.filter-item.active {
+  background-color: #0f548c;
+  color: white;
+}
+
+.filter-item:hover {
+  cursor: pointer;
+}
+
+.filter-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 5px;
+}
